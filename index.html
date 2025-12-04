@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Attendance Tracker</h1>
+        <div class="date-display" id="dateDisplay"></div>
+
+        <div class="add-person-form">
+            <input type="text" id="nameInput" placeholder="Enter person's name..." />
+            <button class="add-btn" onclick="addPerson()">Add Person</button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card total">
+                <div class="stat-number" id="totalCount">0</div>
+                <div class="stat-label">Total People</div>
+            </div>
+            <div class="stat-card present">
+                <div class="stat-number" id="presentCount">0</div>
+                <div class="stat-label">Present</div>
+            </div>
+            <div class="stat-card absent">
+                <div class="stat-number" id="absentCount">0</div>
+                <div class="stat-label">Absent</div>
+            </div>
+            <div class="stat-card unmarked">
+                <div class="stat-number" id="unmarkedCount">0</div>
+                <div class="stat-label">Unmarked</div>
+            </div>
+        </div>
+
+        <div class="attendance-list">
+            <div class="section-header">
+                <h2>Attendance List</h2>
+                <button class="clear-all-btn" onclick="clearAll()">Clear All</button>
+            </div>
+            <div id="attendanceContainer"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
